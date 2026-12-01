@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-01",
+    "clock": "08:00 EST / 14:00 CET",
+    "title": "The minimum-force requirement",
+    "summary": "Lamont, California: reported use of force and the applicable regulatory benchmark. Necessity and proportionality remain unresolved. Imported daily report; source links and cue timing not independently reverified during publication.",
+    "srt": "editions/2026-12-01.srt",
+    "sources": [
+      {
+        "title": "Dated source reader and limitations",
+        "url": "docs/2026-12-01.md"
+      },
+      {
+        "title": "8 CFR §287.8",
+        "url": "https://www.law.cornell.edu/cfr/text/8/287.8"
+      }
+    ]
+  },
+  {
     "date": "2026-11-30",
     "clock": "08:00 EST / 14:00 CET",
     "title": "Virginia: limits on delegated enforcement",
