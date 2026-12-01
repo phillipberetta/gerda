@@ -1,0 +1,22 @@
+[
+  {
+    "date": "2026-11-30",
+    "clock": "08:00 EST / 14:00 CET",
+    "title": "Virginia: limits on delegated enforcement",
+    "summary": "Inaugural edition imported from the earlier pool report. Its reporting and cue timing have not been independently reverified during deployment.",
+    "srt": "editions/2026-11-30.srt",
+    "sources": [
+      {
+        "title": "8 U.S.C. §1357(g)",
+        "url": "https://www.law.cornell.edu/uscode/text/8/1357"
+      },
+      {
+        "title": "Virginia Code §15.2-1726.1",
+        "url": "https://law.lis.virginia.gov/vacodeupdates/title15.2/section15.2-1726.1/"
+      },
+      {
+        "title": "Original edition cites November 23 Fourth Circuit proceedings and November 27 Loudoun reporting; exact article and opinion links pending source recovery."
+      }
+    ]
+  }
+]
