@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-02",
+    "clock": "08:00 EST / 14:00 CET",
+    "title": "The courthouse has rules",
+    "summary": "Ohio: DOJ preliminary injunction denied. Boston: challenge to paused ICE home-entry policy remains unresolved. Cue alignment provisional.",
+    "srt": "editions/2026-12-02.srt",
+    "sources": [
+      {
+        "title": "Dated source reader",
+        "url": "docs/2026-12-02.md"
+      },
+      {
+        "title": "United States v. D'Varga — Dec. 1 order",
+        "url": "https://storage.courtlistener.com/recap/gov.uscourts.ohsd.315148/gov.uscourts.ohsd.315148.34.0.pdf"
+      },
+      {
+        "title": "Reuters — Boston hearing, Dec. 1",
+        "url": "https://www.reuters.com/legal/government/immigrant-rights-groups-urge-judge-block-ice-entering-homes-without-warrants-2026-12-01/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-01",
     "clock": "08:00 EST / 14:00 CET",
     "title": "The minimum-force requirement",
