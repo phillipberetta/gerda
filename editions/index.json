@@ -1,5 +1,30 @@
 [
   {
+    "date": "2026-12-03",
+    "clock": "08:00 EST / 14:00 CET",
+    "title": "The training syllabus",
+    "summary": "ICE training audit reported by AP and CBS; Maryland preliminary relief and individualized flight-risk assessment. Primary audit and written order not retrieved; cue alignment provisional.",
+    "srt": "editions/2026-12-03.srt",
+    "sources": [
+      {
+        "title": "Dated source reader",
+        "url": "docs/2026-12-03.md"
+      },
+      {
+        "title": "AP — training audit, Dec. 2",
+        "url": "https://abcnews.com/US/wireStory/watchdog-finds-ice-weakened-officer-readiness-sharply-cutting-138615849"
+      },
+      {
+        "title": "Maryland Matters — preliminary relief, Dec. 2",
+        "url": "https://marylandmatters.org/2026/12/02/federal-judge-orders-pause-on-warrantless-ice-arrests-in-maryland/"
+      },
+      {
+        "title": "UN noon briefing, Dec. 2",
+        "url": "https://www.un.org/sg/fr/node/401528"
+      }
+    ]
+  },
+  {
     "date": "2026-12-02",
     "clock": "08:00 EST / 14:00 CET",
     "title": "The courthouse has rules",
