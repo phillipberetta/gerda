@@ -1,5 +1,30 @@
 [
   {
+    "date": "2026-12-04",
+    "clock": "08:00 EST / 14:00 CET",
+    "title": "The appointment is apparently optional",
+    "summary": "GAO medical-care audit: payment interruption, provider access, and untracked referral outcomes. Cue alignment provisional.",
+    "srt": "editions/2026-12-04.srt",
+    "sources": [
+      {
+        "title": "Dated source reader and correction",
+        "url": "docs/2026-12-04.md"
+      },
+      {
+        "title": "GAO-27-108039 — December 3 audit",
+        "url": "https://www.gao.gov/products/gao-27-108039"
+      },
+      {
+        "title": "Senator Murray — December 3 response",
+        "url": "https://www.murray.senate.gov/murray-sounds-alarm-on-watchdog-report-on-deteriorating-medical-care-of-people-detained-by-ice/"
+      },
+      {
+        "title": "UN — December 3 briefing",
+        "url": "https://www.un.org/sg/fr/node/401528"
+      }
+    ]
+  },
+  {
     "date": "2026-12-03",
     "clock": "08:00 EST / 14:00 CET",
     "title": "The training syllabus",
@@ -19,7 +44,7 @@
         "url": "https://marylandmatters.org/2026/12/02/federal-judge-orders-pause-on-warrantless-ice-arrests-in-maryland/"
       },
       {
-        "title": "UN noon briefing, Dec. 2",
+        "title": "UN noon briefing, Dec. 3 (date corrected; see Dec. 4 source reader)",
         "url": "https://www.un.org/sg/fr/node/401528"
       }
     ]
