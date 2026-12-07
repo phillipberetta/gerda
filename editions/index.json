@@ -1,5 +1,38 @@
 [
   {
+    "date": "2026-12-07",
+    "clock": "08:00 EST / 14:00 CET",
+    "title": "The timestamp is not a time machine",
+    "summary": "Washington proposed class action; San Francisco warrant timing scrutiny; Minnesota counterexample on habeas remedy. Cue alignment provisional.",
+    "srt": "editions/2026-12-07.srt",
+    "sources": [
+      {
+        "title": "Dated source reader",
+        "url": "docs/2026-12-07.md"
+      },
+      {
+        "title": "KTVU — December 4 court scrutiny and DHS response",
+        "url": "https://www.ktvu.com/news/judge-san-francisco-alleges-ice-backdating-arrest-warrants"
+      },
+      {
+        "title": "KUOW — December 4 Washington suit",
+        "url": "https://www.kuow.org/immigration/2026-12-04/illegal-arrests-at-center-of-new-wa-class-action-lawsuit-against-mass-deportation"
+      },
+      {
+        "title": "Pinos Pinos v. Venturella — November 30 opinion, ECF 12",
+        "url": "https://law.justia.com/cases/federal/district-courts/minnesota/mndce/0:2026cv03526/235432/12/"
+      },
+      {
+        "title": "8 USC 1357",
+        "url": "https://www.law.cornell.edu/uscode/text/8/1357"
+      },
+      {
+        "title": "8 CFR 287.8",
+        "url": "https://www.law.cornell.edu/cfr/text/8/287.8"
+      }
+    ]
+  },
+  {
     "date": "2026-12-04",
     "clock": "08:00 EST / 14:00 CET",
     "title": "The appointment is apparently optional",
