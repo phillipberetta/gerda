@@ -1,5 +1,38 @@
 [
   {
+    "date": "2026-12-08",
+    "clock": "08:00 EST / 14:00 CET",
+    "title": "A pending appeal is not a calendar",
+    "summary": "Asadli: conditional release ordered after prolonged detention; Guzmán implementing order recovered, with timestamp and disclosure requirements. Release and compliance unverified; cue alignment provisional.",
+    "srt": "editions/2026-12-08.srt",
+    "sources": [
+      {
+        "title": "Dated source reader",
+        "url": "docs/2026-12-08.md"
+      },
+      {
+        "title": "Asadli v. Castro — December 7 order",
+        "url": "https://app.midpage.ai/document/asadli-v-castro--ced2140a-b857-45e3-a3f4-61f8d9e059a4"
+      },
+      {
+        "title": "Guzmán — December 2 implementing order, ECF 65",
+        "url": "https://nipnlg.org/sites/default/files/2026-12/Guzman_Order.pdf"
+      },
+      {
+        "title": "Guzmán — December 4 memorandum, ECF 66",
+        "url": "https://law.justia.com/cases/federal/district-courts/maryland/mddce/1%3A2026cv03579/613124/66/"
+      },
+      {
+        "title": "UN News — December 7 humanitarian appeal",
+        "url": "https://www.globalissues.org/news/2026/12/07/44779"
+      },
+      {
+        "title": "Reuters — December 7 Gaza flooding",
+        "url": "https://www.reuters.com/business/environment/rain-turns-1000-gaza-displacement-camps-into-disaster-areas-2026-12-07/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "clock": "08:00 EST / 14:00 CET",
     "title": "The timestamp is not a time machine",
