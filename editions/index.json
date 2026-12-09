@@ -1,5 +1,38 @@
 [
   {
+    "date": "2026-12-09",
+    "clock": "08:00 EST / 14:00 CET",
+    "title": "A classification is not a waiver",
+    "summary": "Senate minority report on third-country monitoring; D.V.D. argument scheduled; Fourth Circuit waiver evidence and prejudice remand; reported biometrics appeal. Cue alignment provisional.",
+    "srt": "editions/2026-12-09.srt",
+    "sources": [
+      {
+        "title": "Dated source reader",
+        "url": "docs/2026-12-09.md"
+      },
+      {
+        "title": "Senate Foreign Relations minority report, Dec. 8",
+        "url": "https://www.foreign.senate.gov/download/sfrc-minority-report-at-what-cost_-the-continuing-costs-and-consequences-of-third-country-deportation-deals-december-2026"
+      },
+      {
+        "title": "Supreme Court docket 26-426",
+        "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-426.html"
+      },
+      {
+        "title": "Sousa Martins v. Blanche, Dec. 8",
+        "url": "https://www.ca4.uscourts.gov/opinions/261099.P.pdf"
+      },
+      {
+        "title": "J.Z. biometrics appeal reporting, Dec. 8",
+        "url": "https://immigration-analytics.com/2026/12/08/ice-detention-biometrics-appeal/"
+      },
+      {
+        "title": "J.Z. October 7 order",
+        "url": "https://www.govinfo.gov/app/details/USCOURTS-dcd-1_26-cv-01510/USCOURTS-dcd-1_26-cv-01510-1"
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "clock": "08:00 EST / 14:00 CET",
     "title": "A pending appeal is not a calendar",
