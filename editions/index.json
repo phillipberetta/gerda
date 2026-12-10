@@ -1,5 +1,38 @@
 [
   {
+    "date": "2026-12-10",
+    "clock": "08:00 EST / 14:00 CET",
+    "title": "The stopwatch has applied for admission to the bar",
+    "summary": "D.V.D. oral argument: counsel access and interview data gaps; expedited-removal review correction; notice versus evidence production. No merits ruling. Cue alignment provisional.",
+    "srt": "editions/2026-12-10.srt",
+    "sources": [
+      {
+        "title": "Dated source reader",
+        "url": "docs/2026-12-10.md"
+      },
+      {
+        "title": "Supreme Court oral argument transcript, Dec. 9",
+        "url": "https://www.supremecourt.gov/oral_arguments/argument_transcripts/2026/26-426_g2bh.pdf"
+      },
+      {
+        "title": "Supreme Court docket 26-426",
+        "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-426.html"
+      },
+      {
+        "title": "8 USC 1225",
+        "url": "https://www.law.cornell.edu/uscode/text/8/1225"
+      },
+      {
+        "title": "Reuters, Dec. 9",
+        "url": "https://www.reuters.com/legal/government/supreme-court-weighs-trump-deportations-countries-where-migrants-have-no-ties-2026-12-09/"
+      },
+      {
+        "title": "WHO Security Council briefing, Dec. 9",
+        "url": "https://www.who.int/news-room/speeches/item/who-director-general-s-remarks-at-united-nations-security-council-briefing-on-ebola-in-the-democratic-republic-of-the-congo---9-december-2026"
+      }
+    ]
+  },
+  {
     "date": "2026-12-09",
     "clock": "08:00 EST / 14:00 CET",
     "title": "A classification is not a waiver",
