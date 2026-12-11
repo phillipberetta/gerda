@@ -1,5 +1,42 @@
 [
   {
+    "date": "2026-12-11",
+    "clock": "08:00 EST / 14:00 CET",
+    "title": "The filing cabinet is not compliance",
+    "summary": "DHS revises family parole termination after judicial scrutiny; HHS proposes Head Start eligibility verification and estimates transfers; South Sudan hunger forecast. No new compliance outcome established. Cue alignment provisional.",
+    "srt": "editions/2026-12-11.srt",
+    "sources": [
+      {
+        "title": "Dated source reader and pre-inspection note",
+        "url": "docs/2026-12-11.md"
+      },
+      {
+        "title": "USCIS bulletin, Dec. 10",
+        "url": "https://content.govdelivery.com/accounts/USDHSCIS/bulletins/435f068"
+      },
+      {
+        "title": "FRP termination, public-inspection notice 2026-25224",
+        "url": "https://public-inspection.federalregister.gov/2026-25224.pdf"
+      },
+      {
+        "title": "Doe v. Noem, Jan. 24 memorandum and order, ECF 258",
+        "url": "https://docs.justia.com/cases/federal/district-courts/massachusetts/madce/1%3A2025cv10495/281389/258"
+      },
+      {
+        "title": "Head Start proposed rule 2026-25211",
+        "url": "https://public-inspection.federalregister.gov/2026-25211.pdf"
+      },
+      {
+        "title": "FAO/UNICEF/WFP, Dec. 10",
+        "url": "https://www.fao.org/south-sudan/news/detail/a-record-8.7-million-people-in-south-sudan-face-severe-food-insecurity-as-hunger-and-child-malnutrition-are-set-to-worsen-in-2027-unless-urgent-action-is-taken/en"
+      },
+      {
+        "title": "Reuters, Dec. 10 — South Sudan famine risk",
+        "url": "https://www.reuters.com/world/africa/hunger-monitor-says-eight-areas-south-sudan-face-risk-of-famine-april-july-2027-2026-12-10/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "clock": "08:00 EST / 14:00 CET",
     "title": "The stopwatch has applied for admission to the bar",
