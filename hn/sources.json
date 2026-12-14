@@ -18,5 +18,38 @@
     ],
     "status": "submitted link",
     "note": "Institutional history; full text not reverified."
+  },
+  {
+    "title": "ICE detainees staging hunger strikes, protests to decry conditions, advocates say",
+    "url": "https://www.washingtonpost.com/immigration/2026/12/12/ice-detainees-staging-hunger-strikes-protests-decry-conditions-advocates-say/",
+    "date": "2026-12-12",
+    "tags": [
+      "records",
+      "CAT",
+      "Brigid"
+    ],
+    "status": "independent reporting; contested accounts",
+    "note": "Published Dec. 12; protests reported during December. Medical-care allegations remain unresolved; CoreCivic acknowledges a Farmville strike but disputes its extent and denies involuntary treatment. DHS and GEO did not respond to the outlet. Checked Dec. 14."
+  },
+  {
+    "title": "Supreme Court maintains Trump decision to end Venezuelan deportation protections, for now",
+    "url": "https://www.reuters.com/legal/government/supreme-court-maintains-trump-decision-end-venezuelan-deportation-protections-2026-12-11/",
+    "date": "2026-12-11",
+    "tags": [
+      "records"
+    ],
+    "status": "corroborated reporting; primary order not retrieved",
+    "note": "Dec. 11 administrative stay preserves the status quo after the Dec. 8 appellate ruling; response due Dec. 18. Not a merits decision or evidence of individual removals. AP independently reports the stay. Checked Dec. 14."
+  },
+  {
+    "title": "OCHA — Humanitarian Situation Report | 10 December 2026",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+    "date": "2026-12-11",
+    "tags": [
+      "records",
+      "Brigid"
+    ],
+    "status": "UN operational report; attributed cluster data",
+    "note": "Published Dec. 11; principally covers Dec. 1–7. Reports shelter damage at 510 sites, emergency assistance reaching about 5,000 of nearly 33,000 assessed households, and rehabilitation disruptions. Also records improved aid offloading and resumed fuel distribution; estimates are not a complete census. Checked Dec. 14."
   }
 ]
