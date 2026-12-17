@@ -119,5 +119,38 @@
     ],
     "status": "UN OCHA operational summary; attributed field estimates",
     "note": "Published Dec. 15, covering Dec. 8–14 and earlier developments. Reports fighting disrupted healthcare access for over 76,000 displaced people near Plaine Savo in DRC; ten or more South Kivu health centers closed or relocated. WFP reportedly reached 1.6 million of 2.2 million targeted monthly. These operational estimates are not a comprehensive census; actual restoration of access remains unverified. Checked Dec. 16."
+  },
+  {
+    "title": "Security of Taxpayer Information: ICE Needs to Take Immediate Action to Address Inadequate Oversight of Safeguards",
+    "url": "https://www.gao.gov/products/gao-27-108684",
+    "date": "2026-12-16",
+    "tags": [
+      "records",
+      "research"
+    ],
+    "status": "primary GAO audit; recommendations open",
+    "note": "Released Dec. 16. GAO reports that as of October 2026 no ICE office accepted responsibility for oversight of tax-data safeguards, following an August 2025 IRS transfer covering about 47,000 individuals. DHS agreed to both recommendations, with implementation planned before the end of 2027. Audit identifies risk, not proof of misuse; legality of the transfer is outside its scope. Two preliminary injunctions are noted. Checked Dec. 17."
+  },
+  {
+    "title": "Customs and Border Protection: Actions Needed to Better Manage Risks of Vehicle Pursuits",
+    "url": "https://www.gao.gov/products/gao-27-108459",
+    "date": "2026-12-16",
+    "tags": [
+      "records",
+      "Brigid"
+    ],
+    "status": "primary GAO audit; agency response included",
+    "note": "Released Dec. 16; examines pursuit oversight and training, including records for activity since 2018. GAO identified unreliable training certification records and gaps in supervisory review; site visits covered eight stations in three sectors. DHS agreed with nine of twelve recommendations and disagreed with three. Risk reduction and actual implementation remain unverified. Checked Dec. 17."
+  },
+  {
+    "title": "Attacks on Health Care in the occupied Palestinian territory (16 - 30 November 2026)",
+    "url": "https://reliefweb.int/report/occupied-palestinian-territory/attacks-health-care-occupied-palestinian-territory-16-30-november-2026",
+    "date": "2026-12-17",
+    "tags": [
+      "research",
+      "Brigid"
+    ],
+    "status": "NGO open-source incident compilation; contested accounts",
+    "note": "Published Dec. 17 for Nov. 16–30. Insecurity Insight documents reports of disruption near medical facilities and impediments to ambulance and relief-team access. In the Nov. 27 MSF clinic incident, MSF reports a direct strike on its premises; Israeli forces acknowledge the strike but allege the guards were Hamas operatives. The compilation explicitly lacks ground verification and is neither complete nor representative. Checked Dec. 17; underlying incidents not independently audited."
   }
 ]
