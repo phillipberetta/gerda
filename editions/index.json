@@ -1,5 +1,38 @@
 [
   {
+    "date": "2026-12-18",
+    "clock": "08:00 EST / 14:00 CET",
+    "title": "A change in practice is not proof of compliance",
+    "summary": "San Francisco ICE warrant timing testimony; California City congressional oversight and medical care deficiencies; Brigid retrospective medical-access reporting. No verified remedial implementation. Cue alignment provisional.",
+    "srt": "editions/2026-12-18.srt",
+    "sources": [
+      {
+        "title": "Dated source reader and timing limitations",
+        "url": "docs/2026-12-18.md"
+      },
+      {
+        "title": "NBC Bay Area, December 17 — December 16 ICE testimony",
+        "url": "https://www.nbcbayarea.com/news/local/sf-ice-director-preceded-warrants-license-plate-check-unit/4192373/?amp=1"
+      },
+      {
+        "title": "8 USC 1357(a)(2) — statutory benchmark",
+        "url": "https://uscode.house.gov/us/usc/119-124/t8/s1357/"
+      },
+      {
+        "title": "Padilla and Schiff — December 17 oversight letter",
+        "url": "https://www.padilla.senate.gov/newsroom/press-releases/padilla-schiff-demand-answers-on-conditions-of-california-city-ice-detention-facility/"
+      },
+      {
+        "title": "Insecurity Insight — November 16–30 (HN manifest, December 17)",
+        "url": "https://reliefweb.int/report/occupied-palestinian-territory/attacks-health-care-occupied-palestinian-territory-16-30-november-2026"
+      },
+      {
+        "title": "White House — November 6 appointment of chief of staff",
+        "url": "https://www.whitehouse.gov/releases/2026/11/president-trump-names-stephen-miller-as-33rd-white-house-chief-of-staff/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "clock": "08:00 EST / 14:00 CET",
     "title": "The filing cabinet is not compliance",
