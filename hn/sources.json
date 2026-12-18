@@ -152,5 +152,40 @@
     ],
     "status": "NGO open-source incident compilation; contested accounts",
     "note": "Published Dec. 17 for Nov. 16–30. Insecurity Insight documents reports of disruption near medical facilities and impediments to ambulance and relief-team access. In the Nov. 27 MSF clinic incident, MSF reports a direct strike on its premises; Israeli forces acknowledge the strike but allege the guards were Hamas operatives. The compilation explicitly lacks ground verification and is neither complete nor representative. Checked Dec. 17; underlying incidents not independently audited."
+  },
+  {
+    "title": "Amica Center for Immigrant Rights v. EOIR — Memorandum Opinion (D.D.C.)",
+    "url": "https://law.justia.com/cases/federal/district-courts/district-of-columbia/dcdce/1:2026cv00696/289845/68/",
+    "date": "2026-12-16",
+    "tags": [
+      "records",
+      "CAT"
+    ],
+    "status": "primary judicial record reproduced by Justia; partial APA stay",
+    "note": "Filed Dec. 16, ECF 68, newly covered by Reuters Dec. 17. Under 5 USC 705 the court postponed three BIA appeal-rule amendments (8 CFR 1003.1(d)(2)(ii), 1003.38(b), 1003.106(c)), including shortened filing deadlines and restrictions on review. Other provisions were not stayed. EOIR cites the appeals backlog, disputes the reasoning and is reviewing appellate options. Not a final merits judgment; subsequent compliance unverified. Checked Dec. 18.",
+    "reader": "https://www.reuters.com/legal/government/us-judge-blocks-trump-administration-accelerating-immigration-appeals-2026-12-17/"
+  },
+  {
+    "title": "The Feds Are Forcing Immigrant Teens Into Indefinite Detention Even After Their Charges Are Dropped",
+    "url": "https://nysfocus.com/2026/12/17/new-york-ice-immigrant-teens-detention",
+    "date": "2026-12-17",
+    "tags": [
+      "records",
+      "research",
+      "Brigid"
+    ],
+    "status": "independent investigation co-published with The Intercept; selected cases",
+    "note": "Published Dec. 17; retrospective review of litigation and detention decisions in 2025–26. Reports headquarters overrides of staff release recommendations in selected cases involving minors. ORR emphasizes sponsor vetting and safety; ICE says overrides are infrequent and can increase or decrease restrictions. The report also identifies a case where a judge declined release under the Laken Riley Act. Not a representative sample; individual files not independently audited. Checked Dec. 18."
+  },
+  {
+    "title": "OCHA — Humanitarian Situation Report | 17 December 2026",
+    "url": "https://www.ochaopt.org/content/humanitarian-situation-report-17-december-2026",
+    "date": "2026-12-18",
+    "tags": [
+      "records",
+      "Brigid"
+    ],
+    "status": "UN operational report; attributed cluster and survey estimates",
+    "note": "Report dated Dec. 17, published Dec. 18; Gaza reporting period principally Dec. 8–14. About 10,800 of 45,400 assessed flood-affected households received emergency assistance since Dec. 2. OCHA identifies supply restrictions and shelter funding gaps alongside response efforts; WFP reports improved availability of some foods and lower reported market-access difficulties in November. Assessed households and survey respondents are not a comprehensive census. Checked Dec. 18."
   }
 ]
