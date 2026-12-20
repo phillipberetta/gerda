@@ -221,5 +221,53 @@
     ],
     "status": "UN institutional release; reported program outcomes and future commitments",
     "note": "Published Dec. 18; meeting dated Dec. 10. UN reports 29,500 people have returned safely through the area-based durable-solutions program, against an intended reach of 60,000. Continuing conflict and climate shocks leave over 2.5 million needing assistance. Return counts do not establish long-term safety, voluntary choice or durable reintegration; independent follow-up not retrieved. Checked Dec. 19."
+  },
+  {
+    "title": "Trump administration sued over use of airline passenger data for immigration arrests",
+    "url": "https://www.reuters.com/legal/government/trump-administration-sued-over-use-airline-passenger-data-immigration-arrests-2026-12-19/",
+    "date": "2026-12-19",
+    "tags": [
+      "records",
+      "research"
+    ],
+    "status": "independent reporting; newly filed APA challenge",
+    "note": "Reuters page dated Dec. 19; complaint filed Dec. 18 in D. Mass. Six civil society and labor organizations challenge TSA passenger-data transfers to ICE and the airport arrest policy. Plaintiffs allege unauthorized repurposing of Secure Flight data beginning May 2025 and violations of detention requirements. DHS did not respond to Reuters. Allegations are not findings; no remedial order verified. Checked Dec. 20.",
+    "reader": "https://americanoversight.org/litigation/venezuelan-association-of-massachusetts-undocublack-network-make-the-road-new-york-association-of-flight-attendants-cwa-american-federation-of-teachers-and-service-employees-international-union-v/"
+  },
+  {
+    "title": "Tuberculosis cases confirmed at Appleton immigration prison",
+    "url": "https://www.mprnews.org/story/2026/12/19/tuberculosis-cases-confirmed-at-appleton-immigration-prison",
+    "date": "2026-12-19",
+    "tags": [
+      "records",
+      "Brigid"
+    ],
+    "status": "independent reporting; operator confirmation, state verification pending",
+    "note": "Published and updated Dec. 19. CoreCivic reports two TB cases and says isolation, treatment and exposure-monitoring protocols are in place; Minnesota health officials received two suspected-case reports but had not independently confirmed them. State inspectors were denied access Dec. 16; DHS cites entry procedures. A Dec. 18 habeas petition alleges inadequate conditions; MPR reports a non-transfer order, not a merits ruling. Care delivery and transmission outcomes unverified. Checked Dec. 20.",
+    "reader": "https://www.health.state.mn.us/news/pressrel/2026/inspect121626.html"
+  },
+  {
+    "title": "U.S. Senate roll call 339 — concurrence in House amendment to S. 1353 (FISA extension)",
+    "url": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00339.htm",
+    "date": "2026-12-20",
+    "tags": [
+      "records",
+      "research"
+    ],
+    "status": "primary legislative vote record; enactment not verified",
+    "note": "Official roll call dates the Senate concurrence to Dec. 20, 73–25. The Senate press gallery identifies the amendment as the FISA extension despite the underlying measure's memorial-related title. Reuters reports House approval the preceding week and civil-liberties concerns over warrantless collection and queries; intelligence officials defend the foreign-intelligence function. Signature, operative text and implementation not independently verified. Checked Dec. 20.",
+    "reader": "https://www.reuters.com/world/us/us-senate-blocks-defense-policy-bill-approves-fisa-renewal-2026-12-20/"
+  },
+  {
+    "title": "Parts of South Sudan could face famine as early as this month, sources say",
+    "url": "https://www.reuters.com/business/environment/parts-south-sudan-could-face-famine-early-this-month-sources-say-2026-12-20/",
+    "date": "2026-12-20",
+    "tags": [
+      "records",
+      "Brigid"
+    ],
+    "status": "independent reporting on forthcoming famine review; projection not final classification",
+    "note": "Published Dec. 20. Four sources familiar with an unpublished Famine Review Committee assessment describe projected famine in three Jonglei areas during December–March, earlier than the Dec. 10 IPC risk outlook. Sources report government endorsement; government, IPC and FRC did not respond to Reuters. The underlying review remains unpublished as of this check; not evidence that famine has already occurred. Checked Dec. 20.",
+    "reader": "https://www.unicef.org/press-releases/record-87-million-people-south-sudan-face-severe-food-insecurity-hunger-and-child"
   }
 ]
