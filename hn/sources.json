@@ -243,7 +243,7 @@
       "Brigid"
     ],
     "status": "independent reporting; operator confirmation, state verification pending",
-    "note": "Published and updated Dec. 19. CoreCivic reports two TB cases and says isolation, treatment and exposure-monitoring protocols are in place; Minnesota health officials received two suspected-case reports but had not independently confirmed them. State inspectors were denied access Dec. 16; DHS cites entry procedures. A Dec. 18 habeas petition alleges inadequate conditions; MPR reports a non-transfer order, not a merits ruling. Care delivery and transmission outcomes unverified. Checked Dec. 20.",
+    "note": "Published and updated Dec. 19. CoreCivic reports two TB cases and says isolation, treatment and exposure-monitoring protocols are in place; Minnesota health officials received two suspected-case reports but had not independently confirmed them. State inspectors were denied access Dec. 16; DHS cites entry procedures. A Dec. 18 habeas petition alleges inadequate conditions; MPR reports a non-transfer order, not a merits ruling. Care delivery and transmission outcomes unverified. Checked Dec. 20. Update Dec. 21: the operator retracted its confirmation late Dec. 19; see the Dec. 20 MPR correction. Both cases remain suspected.",
     "reader": "https://www.health.state.mn.us/news/pressrel/2026/inspect121626.html"
   },
   {
@@ -267,7 +267,53 @@
       "Brigid"
     ],
     "status": "independent reporting on forthcoming famine review; projection not final classification",
-    "note": "Published Dec. 20. Four sources familiar with an unpublished Famine Review Committee assessment describe projected famine in three Jonglei areas during December–March, earlier than the Dec. 10 IPC risk outlook. Sources report government endorsement; government, IPC and FRC did not respond to Reuters. The underlying review remains unpublished as of this check; not evidence that famine has already occurred. Checked Dec. 20.",
+    "note": "Published Dec. 20. Four sources familiar with an unpublished Famine Review Committee assessment describe projected famine in three Jonglei areas during December–March, earlier than the Dec. 10 IPC risk outlook. Sources report government endorsement; government, IPC and FRC did not respond to Reuters. The underlying review remains unpublished as of this check; not evidence that famine has already occurred. Checked Dec. 20. Update Dec. 21: the IPC release and joint UN agency statement now substantiate the projection; see the Dec. 21 entry. Forecast remains distinct from observed famine.",
     "reader": "https://www.unicef.org/press-releases/record-87-million-people-south-sudan-face-severe-food-insecurity-hunger-and-child"
+  },
+  {
+    "title": "Company behind Appleton facility retracts tuberculosis confirmation, says cases are now 'suspected'",
+    "url": "https://www.mprnews.org/story/2026/12/20/appleton-immigration-facility-tuberculosis-cases-corecivic-retracts-confirmation?app=",
+    "date": "2026-12-20",
+    "tags": [
+      "records",
+      "Brigid"
+    ],
+    "status": "independent reporting; material correction to operator statement",
+    "note": "Published Dec. 20; CoreCivic withdrew its Dec. 19 confirmation that evening and now classifies both cases as suspected. MPR reports unresolved questions about testing, notification and treatment; DHS cites visitation procedures for the denied state inspection. No confirmed diagnosis or independent assessment of care delivery. Supersedes the operator-confirmation status in the Dec. 19 entry. Checked Dec. 21."
+  },
+  {
+    "title": "South Sudan: Acute Food Insecurity Situation for September–November 2026 and Projections for December 2026–March 2027 and April–July 2027",
+    "url": "https://www.ipcinfo.org/ipc-country-analysis/details-map/fi/c/1165514/",
+    "date": "2026-12-21",
+    "tags": [
+      "records",
+      "Brigid"
+    ],
+    "status": "IPC release indexed; joint UN agency statement corroborates projection",
+    "note": "Dec. 21 release supersedes the Dec. 20 advance reporting. FRC projects famine by the end of March 2027 in Nyirol, Uror and Akobo West, with risk in Akobo East. FAO, UNICEF and WFP welcome a presidential access order but distinguish it from aid actually reaching communities. Forecast, not confirmation of current famine. IPC landing-page index and joint statement checked Dec. 21; direct IPC retrieval failed, full assessment not reviewed.",
+    "reader": "https://wfpusa.org/news/famine-projected-three-areas-south-sudan/"
+  },
+  {
+    "title": "Afghanistan: Humanitarian Update, November 2026",
+    "url": "https://www.unocha.org/publications/report/afghanistan/afghanistan-humanitarian-update-november-2026",
+    "date": "2026-12-21",
+    "tags": [
+      "records",
+      "Brigid"
+    ],
+    "status": "UN OCHA operational update; reported assistance and projections",
+    "note": "Published Dec. 21, covering November and winter outlook. OCHA reports cash assistance for home repairs or rebuilding for about 650 flood-affected families in Ghor and nearly 85,000 returns from Iran and Pakistan in November. Returnees face housing, employment and service-access barriers. Winter food insecurity figures are projections; assistance receipt is not proof of completed rebuilding or durable reintegration. Checked Dec. 21."
+  },
+  {
+    "title": "From target lists to live targeting, ICE's intelligence expansion reshapes enforcement",
+    "url": "https://www.reuters.com/legal/government/target-lists-live-targeting-ices-intelligence-expansion-reshapes-enforcement-2026-12-21/",
+    "date": "2026-12-21",
+    "tags": [
+      "records",
+      "research"
+    ],
+    "status": "Reuters investigation of contracts and court records; related-party disclosure",
+    "note": "Published Dec. 21; reviews procurement and enforcement since 2025. Reports expansion of data-provider contracts and selected judicial findings concerning detention and stops; DHS maintains its methods are constitutional. Thomson Reuters, the news outlet's parent, is itself identified as a contractor; independent FedScoop reporting from October corroborates the contractual relationship, not every finding in this investigation. Procurement does not establish access to particular records, use in every case or unlawful conduct. Checked Dec. 21; underlying contracts and rulings not independently audited.",
+    "reader": "https://fedscoop.com/dhs-ice-surveillance-caci-thomson-reuters/?trk=article-ssr-frontend-pulse_little-text-block"
   }
 ]
