@@ -1,5 +1,50 @@
 [
   {
+    "date": "2026-12-21",
+    "clock": "08:00 EST / 14:00 CET",
+    "title": "Vacatur is not an injunction",
+    "summary": "Guantánamo detention policy vacated; TSA–ICE passenger-data lawsuit; Appleton TB confirmation retracted; Brigid South Sudan famine projection. Remedial implementation and cue alignment unverified.",
+    "srt": "editions/2026-12-21.srt",
+    "sources": [
+      {
+        "title": "Dated source reader and timing limitations",
+        "url": "docs/2026-12-21.md"
+      },
+      {
+        "title": "Luna Gutierrez v. Mullin — December 18 opinion, ECF 142",
+        "url": "https://law.justia.com/cases/federal/district-courts/district-of-columbia/dcdce/1%3A2025cv01766/281278/142/"
+      },
+      {
+        "title": "AP — Guantánamo decision and DHS response, December 18",
+        "url": "https://abcnews.com/US/wireStory/federal-judge-bars-us-holding-immigrants-awaiting-deportation-139046658"
+      },
+      {
+        "title": "American Oversight — TSA–ICE complaint, December 18",
+        "url": "https://americanoversight.org/litigation/venezuelan-association-of-massachusetts-undocublack-network-make-the-road-new-york-association-of-flight-attendants-cwa-american-federation-of-teachers-and-service-employees-international-union-v/"
+      },
+      {
+        "title": "MPR — Appleton tuberculosis report, December 19, updated December 20",
+        "url": "https://www.mprnews.org/story/2026/12/19/tuberculosis-cases-confirmed-at-appleton-immigration-prison"
+      },
+      {
+        "title": "MPR — CoreCivic retraction, December 20",
+        "url": "https://www.mprnews.org/story/2026/12/20/appleton-immigration-facility-tuberculosis-cases-corecivic-retracts-confirmation"
+      },
+      {
+        "title": "Reuters — South Sudan famine projection, December 20",
+        "url": "https://www.reuters.com/business/environment/parts-south-sudan-could-face-famine-early-this-month-sources-say-2026-12-20/"
+      },
+      {
+        "title": "Reuters syndicated full text, December 20",
+        "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/20/exclusive-parts-of-south-sudan-could-face-famine-as-early-as-this-month-sources-say"
+      },
+      {
+        "title": "Reuters — immigration policy and political debate, December 20",
+        "url": "https://www.reuters.com/legal/government/some-young-conservatives-trumps-immigration-crackdown-hasnt-gone-far-enough-2026-12-20/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "clock": "08:00 EST / 14:00 CET",
     "title": "A change in practice is not proof of compliance",
