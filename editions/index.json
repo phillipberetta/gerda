@@ -1,5 +1,38 @@
 [
   {
+    "date": "2026-12-22",
+    "clock": "08:00 EST / 14:00 CET",
+    "title": "Delivery remains the test",
+    "summary": "White House staff turnover; ICE procurement and judicial scrutiny; Brigid IPC famine projection and reported food assistance. Outcomes and cue alignment remain unverified.",
+    "srt": "editions/2026-12-22.srt",
+    "sources": [
+      {
+        "title": "Dated source reader and timing limitations",
+        "url": "docs/2026-12-22.md"
+      },
+      {
+        "title": "CBS News — December 21 White House personnel reporting",
+        "url": "https://www.cbsnews.com/news/stephen-miller-white-house-employees-leaving/"
+      },
+      {
+        "title": "Reuters — December 21 ICE contracts and judicial records",
+        "url": "https://www.reuters.com/legal/government/target-lists-live-targeting-ices-intelligence-expansion-reshapes-enforcement-2026-12-21/"
+      },
+      {
+        "title": "FedScoop — October reporting on contractor relationship (HN)",
+        "url": "https://fedscoop.com/dhs-ice-surveillance-caci-thomson-reuters/"
+      },
+      {
+        "title": "IPC — December 21 South Sudan assessment landing page",
+        "url": "https://www.ipcinfo.org/ipc-country-analysis/details-map/fi/c/1165514/"
+      },
+      {
+        "title": "FAO, UNICEF and WFP — December 21 joint statement and reported operations",
+        "url": "https://wfpusa.org/news/famine-projected-three-areas-south-sudan/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "clock": "08:00 EST / 14:00 CET",
     "title": "Vacatur is not an injunction",
