@@ -315,5 +315,38 @@
     "status": "Reuters investigation of contracts and court records; related-party disclosure",
     "note": "Published Dec. 21; reviews procurement and enforcement since 2025. Reports expansion of data-provider contracts and selected judicial findings concerning detention and stops; DHS maintains its methods are constitutional. Thomson Reuters, the news outlet's parent, is itself identified as a contractor; independent FedScoop reporting from October corroborates the contractual relationship, not every finding in this investigation. Procurement does not establish access to particular records, use in every case or unlawful conduct. Checked Dec. 21; underlying contracts and rulings not independently audited.",
     "reader": "https://fedscoop.com/dhs-ice-surveillance-caci-thomson-reuters/?trk=article-ssr-frontend-pulse_little-text-block"
+  },
+  {
+    "title": "ODNI releases declassified FISC-R December 2026 and FISC March 2026 Section 702 opinions",
+    "url": "https://www.intelligence.gov/ic-on-the-record-database/declassified/odni-releases-declassified-december-2026-foreign-intelligence-surveillance-court-of-review-opinion-foreign-intelligence-surveillance-court-march-2026-fisa-section-702-certification-opinion-and-related-procedures",
+    "date": "2026-12-21",
+    "tags": [
+      "records",
+      "research"
+    ],
+    "status": "primary institutional release; court opinions linked; agency account of safeguards",
+    "note": "Released Dec. 21; appellate opinion dated Dec. 16, lower-court opinion Mar. 17. ODNI describes a partial reversal on the statutory definition of a query, with further proceedings on revised procedures and unresolved Fourth Amendment questions. The statutory restriction on use of information obtained through deficient processes remains in place, according to ODNI, which also reports added audit safeguards. Independent compliance and full underlying opinions not audited. Distinct from Dec. 20 legislative vote. Checked Dec. 22."
+  },
+  {
+    "title": "Attorneys for man shot by ICE in San Antonio press for answers in federal court",
+    "url": "https://www.tpr.org/border-immigration/2026-12-21/attorneys-for-man-shot-by-ice-in-san-antonio-press-for-answers-in-federal-court",
+    "date": "2026-12-21",
+    "tags": [
+      "records",
+      "Brigid"
+    ],
+    "status": "independent local reporting on status conference; contested allegations",
+    "note": "Published Dec. 21, covering that day's hearing following a Dec. 4 shooting. Counsel reports improved hospital access and receipt of some immigration records, but unresolved communication and potential transfer concerns; government counsel says requested records have been supplied and no custody decision after medical discharge has been made. Preliminary injunction motion remains unresolved; next conference Dec. 29. Court records and medical outcomes not independently audited. Checked Dec. 22."
+  },
+  {
+    "title": "UNICEF State of Palestine Humanitarian Situation Update (Gaza Strip and West Bank - Winterization) — 21 December 2026",
+    "url": "https://reliefweb.int/report/occupied-palestinian-territory/unicef-state-palestine-humanitarian-situation-update-gaza-strip-and-west-bank-winterization-21-december-2026",
+    "date": "2026-12-21",
+    "tags": [
+      "records",
+      "Brigid"
+    ],
+    "status": "UNICEF operational update; attributed estimates and reported deliveries",
+    "note": "Originally published Dec. 21, posted on ReliefWeb Dec. 22. UNICEF reports hospital fuel shortages threatening emergency and neonatal care, with flooding impeding rehabilitation access. Reports distribution of 989 family tents and deployment of all 11 recently approved dewatering pumps; delivery does not establish sustained shelter adequacy or restoration of care. Child deaths attributed to health ministry reports are not independently verified by UNICEF. Checked Dec. 22; ReliefWeb summary reviewed, underlying PDF not audited."
   }
 ]
