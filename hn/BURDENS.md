@@ -1,0 +1,59 @@
+# Brigid and HN: entitlement, burdens and performance
+
+22 December 2026 · Editorial and research method
+
+**Changing the label does not change the entitlement or discharge the obligation.** Start with the office or contract, its beneficiary, its authority and the performance due. A reason to stop optional research is distinct from a reason an outstanding obligation has ended.
+
+## Wood: the office commits its holder
+
+Diane P. Wood's *Reflections on the Judicial Oath*, 8 Green Bag 2d 177 (2005), begins with the statutory commitment to impartial justice and equal treatment of rich and poor. Use this as the institutional center: assess performance against the office's duties. Drummond remains a specific public/private-status application of that broader inquiry.
+
+## Make both burdens explicit
+
+For every consequential proposition, retain actor, proposition, source/revision, posture, modality, burden, remedy and performance status.
+
+| Burden | Required record |
+|---|---|
+| Production | Who must supply which facts or documents to put this proposition properly in issue? Record the operative authority, relevant clause, event history, notices, accounts and identified exceptions. |
+| Persuasion | Who bears the risk of nonpersuasion, on which issue, under which standard and at which procedural stage? Record the source of that allocation and the evidence supporting the conclusion. |
+| Claimed discharge | Identify the authorized act, satisfied condition, applicable waiver or completed performance that is said to end the duty. A renamed status or closed ticket alone supplies none. |
+
+These are separate fields, not an invented universal sequence of harm and benefit gates. The project may require authority before accepting a proposed transfer; that internal requirement does not reverse a court's legal burdens. Missing evidence remains identified. It does not establish either compliance or corruption automatically.
+
+## Servicer contracts: test the duty against the account
+
+The publicly filed Nelnet USDS contract, modification P00020, §C.2(o)–(q), printed pp.14–15, addresses nonbillable contractor-caused noncompliant servicing, reimbursement, FSA data ownership and an express immunity acknowledgement. Use it as a dated exemplar; obtain the relevant vendor's operative contract and modifications before applying a clause.
+
+GAO-26-108534 reports that FSA stopped accuracy/call-quality assessments in February 2025, and that, as of December 2025, replacement methods were absent and standards unchanged. It also records metric/penalty waivers. Preserve each waiver's object and scope: an oversight or payment measure cannot silently substitute for proof that an underlying borrower obligation or entitlement changed.
+
+Track agency payment to contractor, borrower payment, account accuracy, notice, correction and remedy separately. A measured response time is not proof of correct servicing; an agency-contractor remedy is not automatically a borrower cause of action.
+
+## Congestion, bias and the claim of noise
+
+Keep delay, directional error and unexplained variability distinct. For an asserted queue explanation, seek arrival/completion records, service requirements, routing and priority rules, exceptions, available capacity and correction history. Measure who bears delay costs, who keeps fees or control, and whether comparable cases receive comparable treatment. Retain counterevidence and alternative explanations.
+
+The public-corruption hypothesis is that role-holders exchange favorable treatment or protection while presenting the resulting diversion or nonperformance as ordinary congestion or noise. Test the exchange, authority, knowledge, benefit and entitlement loss. Repeated adverse outcomes justify inquiry; a criminal characterization requires the applicable elements and evidence. This preserves the theft question as an appropriation-and-accountability question rather than treating every grievance as measurement error.
+
+## Sompo: preserve the unresolved merits
+
+In *Schoeps v. Sompo Holdings*, No.25-1405 (7th Cir. Nov.21, 2025), the court addressed jurisdiction, including plaintiffs' prima-facie burden at dismissal, and found insufficient Illinois claim-related contacts. Certiorari was denied June 8, 2026. Record that disposition separately from ownership, restitution merits and performance. Neither procedural dismissal nor continued possession establishes rightful title by itself.
+
+## Rule 8.3(b): responsibility follows the applicable rule
+
+Illinois Rule 8.3(b) requires a lawyer with knowledge of judicial misconduct raising a substantial fitness question to inform the appropriate authority; (c) preserves specified protections and exceptions. Identify jurisdiction, actor, knowledge, conduct rule, threshold, exception and proper recipient. The reporting trigger differs from proof of an underlying crime. Professional loyalty and role labels supply no independent exception. No automatic report is generated by this research method.
+
+Treat logrolling as an exchange hypothesis requiring evidence of reciprocal benefit and its connection to an official act or duty. Agreement, association or a panel result alone does not prove it. Burdens remain attached to their propositions when roles change.
+
+## Use in each workflow
+
+- **Brigid:** retain Notice → Admissible evidence → Persuasion → Holding → Performance → Correction. Keep production, persuasion and performance distinct; preserve minority positions and unresolved dependencies.
+- **HN:** distinguish an allegation, audit finding, holding, jurisdictional disposition, contractual duty and demonstrated remedy in each source note. When material, identify who must produce the next record and who bears nonpersuasion. A headline, tag or procedural win cannot close the performance question.
+
+## Primary anchors
+
+1. Wood, pp.177–179: https://www.greenbag.org/v8n2/v8n2_articles_wood.pdf
+2. Nelnet filed contract exemplar, §C.2(o)–(q): https://www.sec.gov/Archives/edgar/data/1258602/000125860224000050/exhibit102servicingamend.htm
+3. GAO-26-108534, dated oversight findings: https://files.gao.gov/reports/GAO-26-108534/index.html
+4. Sompo opinion, especially pp.14–15, 23–24: https://www.govinfo.gov/content/pkg/USCOURTS-ca7-25-01405/pdf/USCOURTS-ca7-25-01405-0.pdf
+5. Sompo certiorari docket: https://www.supremecourt.gov/docket/docketfiles/html/public/25-1226.html
+6. Illinois Rule 8.3, amended effective April 1, 2024: https://ilcourtsaudio.blob.core.windows.net/antilles-resources/resources/49d630a2-230a-4720-b137-ede7c1a9251e/RULE%208.3.pdf
