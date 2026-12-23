@@ -1,5 +1,34 @@
 [
   {
+    "date": "2026-12-23",
+    "clock": "08:00 EST / 14:00 CET",
+    "title": "A complaint is not an injunction",
+    "summary": "Somali refugee departure directive and statutory/constitutional challenge; third-country removal reporting; Brigid winterization and medical access. Individual outcomes and cue alignment unverified.",
+    "srt": "editions/2026-12-23.srt",
+    "sources": [
+      {
+        "title": "Dated source reader and timing limitations",
+        "url": "docs/2026-12-23.md"
+      },
+      {
+        "title": "IRAP — ACT v. Rubio, December 22 filing",
+        "url": "https://refugeerights.org/news-resources/act-v-rubio-challenging-the-trump-administrations-policy-targeting-unadjusted-somali-refugees-for-detention-and-removal"
+      },
+      {
+        "title": "Reuters — DHS deadline and litigation, December 22",
+        "url": "https://www.reuters.com/legal/government/us-homeland-security-gives-somali-refugees-two-months-leave-2026-12-22/"
+      },
+      {
+        "title": "CBS — third-country removals and reported living conditions, December 22",
+        "url": "https://www.cbsnews.com/news/us-deportations-central-african-republic/?ftag=CNM-00-10aag9b"
+      },
+      {
+        "title": "UNICEF — winterization update, December 21, indexed December 22 (HN)",
+        "url": "https://reliefweb.int/report/occupied-palestinian-territory/unicef-state-palestine-humanitarian-situation-update-gaza-strip-and-west-bank-winterization-21-december-2026"
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "clock": "08:00 EST / 14:00 CET",
     "title": "Delivery remains the test",
