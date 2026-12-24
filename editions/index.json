@@ -1,5 +1,38 @@
 [
   {
+    "date": "2026-12-24",
+    "clock": "08:00 EST / 14:00 CET",
+    "title": "An administrative stay is not a merits judgment",
+    "summary": "Somali refugee removal policy administratively stayed through January 8; joint status report due December 31; Brigid South Sudan allocation and Haiti healthcare access. Compliance and cue alignment unverified.",
+    "srt": "editions/2026-12-24.srt",
+    "sources": [
+      {
+        "title": "Dated source reader and timing limitations",
+        "url": "docs/2026-12-24.md"
+      },
+      {
+        "title": "ACT v. Rubio — December 23 administrative stay, ECF 14",
+        "url": "https://democracyforward.org/wp-content/uploads/2026/12/14-admin-stay-oder.pdf"
+      },
+      {
+        "title": "Reuters — December 23 stay and government response",
+        "url": "https://www.reuters.com/world/us-judge-temporarily-blocks-trump-effort-deport-somali-refugees-2026-12-23/"
+      },
+      {
+        "title": "OCHA — December 22 South Sudan allocation (HN)",
+        "url": "https://www.unocha.org/publications/report/south-sudan/south-sudan-humanitarian-coordinator-announces-us5-million-avert-famine-three-counties"
+      },
+      {
+        "title": "OCHA — December 23 operational update",
+        "url": "https://www.unocha.org/news/todays-top-news-haiti-occupied-palestinian-territory-sudan-ukraine-afghanistan-fiji"
+      },
+      {
+        "title": "Washington Post — December 24 White House continuity",
+        "url": "https://www.washingtonpost.com/politics/2026/12/24/white-house-staff-open-back-channel-democrats-possible-deals/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "clock": "08:00 EST / 14:00 CET",
     "title": "A complaint is not an injunction",
