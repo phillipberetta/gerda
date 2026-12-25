@@ -1,5 +1,38 @@
 [
   {
+    "date": "2026-12-25",
+    "clock": "08:00 EST / 14:00 CET",
+    "title": "A locator order is not proof of restored access",
+    "summary": "Boston detainee locator stay; Seattle habeas and due-process injunction; Brigid reported medical deliveries and unmet water and food needs. Compliance and cue alignment unverified.",
+    "srt": "editions/2026-12-25.srt",
+    "sources": [
+      {
+        "title": "Dated source reader and timing limitations",
+        "url": "docs/2026-12-25.md"
+      },
+      {
+        "title": "AP — December 24 detainee locator stay",
+        "url": "https://apnews.com/article/b269c667ce2b09375d64bc379ea054b9"
+      },
+      {
+        "title": "ACLU Massachusetts — December 24 order summary (plaintiffs’ counsel)",
+        "url": "https://www.aclum.org/press-releases/federal-court-orders-ice-to-stop-hiding-the-location-of-detained-people/"
+      },
+      {
+        "title": "AP via KUOW — December 24 report on December 23 Seattle habeas ruling",
+        "url": "https://www.kuow.org/immigration/2026-12-24/judge-rules-man-arrested-by-ice-at-seattle-tacoma-airport-had-rights-violated-when-detained"
+      },
+      {
+        "title": "OCHA — December 24 Yemen and Gaza operational briefing",
+        "url": "https://www.unocha.org/news/todays-top-news-yemen-occupied-palestinian-territory"
+      },
+      {
+        "title": "Washington Post — December 24 White House continuity (prior edition)",
+        "url": "https://www.washingtonpost.com/politics/2026/12/24/white-house-staff-open-back-channel-democrats-possible-deals/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "clock": "08:00 EST / 14:00 CET",
     "title": "An administrative stay is not a merits judgment",
