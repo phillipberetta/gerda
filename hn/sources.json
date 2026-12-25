@@ -453,5 +453,40 @@
     ],
     "status": "UN emergency response appeal; attributed operational estimates",
     "note": "Published Dec. 23; reports displacement and healthcare disruptions since Nov. 30. More than 39,000 people reportedly displaced; hospitals closed or operating at reduced capacity. Response plan seeks $60.1 million to assist 184,000 people, complementing the national response. Appeal, funding, access, delivery and health outcomes remain separate; actual funding and restoration of care unverified. Checked Dec. 24."
+  },
+  {
+    "title": "US judge blocks Trump policy that removed migrant detainees' location data",
+    "url": "https://www.reuters.com/legal/government/us-judge-blocks-trump-policy-that-removed-migrant-detainees-location-data-2026-12-24/",
+    "date": "2026-12-24",
+    "tags": [
+      "records",
+      "Brigid"
+    ],
+    "status": "independent reporting corroborated by AP and plaintiffs' counsel; interim stay",
+    "note": "Published Dec. 24; order entered Dec. 24 in Greater Boston Legal Services v. Mullin, D. Mass. Plaintiffs obtained temporary restoration of the prior locator practice for final-order detainees; DHS argued alternative contact methods were available and challenged judicial intervention. Reported finding of likely success is not final merits relief. Agencies must implement restoration; listing and inquiry-response records are needed to establish actual performance. Checked Dec. 25; underlying order not retrieved.",
+    "reader": "https://www.aclum.org/press-releases/federal-court-orders-ice-to-stop-hiding-the-location-of-detained-people/"
+  },
+  {
+    "title": "Judge says man arrested by ICE on airport jetway can't be detained again",
+    "url": "https://abcnews.com/Politics/judge-man-arrested-ice-airport-jetway-detained/story?id=139172574",
+    "date": "2026-12-24",
+    "tags": [
+      "records",
+      "Brigid"
+    ],
+    "status": "independent reporting corroborated by AP; individual due-process relief",
+    "note": "Published Dec. 24; separate ruling concerning the father arrested Nov. 21, distinct from his daughter's previously recorded release. Court finds prior notice and hearing required and restricts renewed detention, subject to urgent circumstances. DHS cited visa overstay; AP reports government argued later bond hearing sufficed and release mooted petition. Pending asylum merits not resolved. Checked Dec. 25; underlying order and continuing compliance not independently verified.",
+    "reader": "https://apnews.com/article/ee3d103fb800959d4c41881254849b1c"
+  },
+  {
+    "title": "OCHA — Today's top news: Yemen, Occupied Palestinian Territory",
+    "url": "https://www.unocha.org/news/todays-top-news-yemen-occupied-palestinian-territory",
+    "date": "2026-12-24",
+    "tags": [
+      "records",
+      "Brigid"
+    ],
+    "status": "UN operational briefing; attributed delivery and survey estimates",
+    "note": "Posted Dec. 24. OCHA reports Dec. 21 supplies and other assistance to at least 18 Yemeni hospitals, while Ta'iz water access remains severely constrained. WFP reports food assistance to about 600,000 people in Gaza in the first half of December alongside continuing funding-related gaps. Delivery, sustained clinical access and health or nutrition outcomes are distinct; estimates not independently audited. Checked Dec. 25."
   }
 ]
