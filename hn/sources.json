@@ -488,5 +488,41 @@
     ],
     "status": "UN operational briefing; attributed delivery and survey estimates",
     "note": "Posted Dec. 24. OCHA reports Dec. 21 supplies and other assistance to at least 18 Yemeni hospitals, while Ta'iz water access remains severely constrained. WFP reports food assistance to about 600,000 people in Gaza in the first half of December alongside continuing funding-related gaps. Delivery, sustained clinical access and health or nutrition outcomes are distinct; estimates not independently audited. Checked Dec. 25."
+  },
+  {
+    "title": "Appleton ICE detention facility: Judge orders release of migrant suspected of having tuberculosis",
+    "url": "https://www.fox9.com/news/appleton-ice-detention-facility-judge-orders-release-migrant-suspected-tuberculosis-dec-25-2026",
+    "date": "2026-12-25",
+    "tags": [
+      "records",
+      "Brigid"
+    ],
+    "status": "independent local reporting on habeas relief; underlying order not retrieved",
+    "note": "Published Dec. 25; order dated Dec. 23 following Dec. 18 petition. Distinct from earlier correction of TB status. Court reportedly found government arrest evidence inadequately authenticated and insufficient to justify detention; ordered release within 72 hours and a supply of medication. Renewed detention requires notice and a hearing at which government must establish its case by clear and convincing evidence. Counsel reported continued custody Friday afternoon. Suspected TB is not a confirmed diagnosis; release and medication delivery unverified. Checked Dec. 26.",
+    "reader": "https://www.startribune.com/immigrant-thought-to-have-tuberculosis-is-to-be-released-from-appleton/601954706"
+  },
+  {
+    "title": "Amsterdam District Court — Verkoop Meta-bril in Nederland verboden",
+    "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
+    "date": "2026-12-24",
+    "tags": [
+      "records",
+      "research"
+    ],
+    "status": "official court summary of provisional civil judgments; contested by defendant",
+    "note": "Dec. 24 judgments ECLI:NL:RBAMS:2026:12601 and 12602; Reuters updated Dec. 25. Court orders a Dutch sales halt and restricts processing of recordings of Dutch residents, including for AI training. Court finds insufficient accountability and legal basis for processing; claims against Luxottica insufficiently substantiated. Meta disputes the assessment and says it will appeal. Oogvereniging warns of loss of assistive access for blind and low-vision users (Dec. 24 statement). Interim relief, not final merits; penalties begin Jan. 18 if noncompliance occurs. Actual sales cessation, processing cessation and accessibility consequences unverified. Checked Dec. 26.",
+    "reader": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/"
+  },
+  {
+    "title": "US military will provide planes and troops for immigration enforcement",
+    "url": "https://apnews.com/article/military-deportation-flights-dhs-immigrants-c482e9accbfaf6ea2a5d8adc23f3ce18",
+    "date": "2026-12-24",
+    "tags": [
+      "records",
+      "Brigid"
+    ],
+    "status": "independent reporting on interagency memoranda; underlying documents not public in report",
+    "note": "Published Dec. 24 afternoon (dated AP syndication); describes a December agreement and a separate September agreement. AP reports distinct departmental cost and reimbursement responsibilities and eligibility exclusions for vulnerable passengers. Pentagon affirms interagency support but declines to discuss internal documents. Agencies would need to produce operative authority, agreements, accounting and medical-screening records to substantiate authorization, actual expenditures and compliance. Neither an agreement nor a stated safeguard establishes performance or a lawful individual removal. Checked Dec. 26.",
+    "reader": "https://abcnews.com/Politics/wireStory/us-military-support-immigration-enforcement-planes-national-guard-139173124"
   }
 ]
