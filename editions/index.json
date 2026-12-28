@@ -1,5 +1,38 @@
 [
   {
+    "date": "2026-12-28",
+    "clock": "08:00 EST / 14:00 CET",
+    "title": "Release and medical access are separate outcomes",
+    "summary": "Appleton habeas order recovered and release reported by counsel; ICE recruitment scrutiny; Brigid custody deaths and shelter access. Medication delivery, wider implementation and cue alignment unverified.",
+    "srt": "editions/2026-12-28.srt",
+    "sources": [
+      {
+        "title": "Dated source reader and timing limitations",
+        "url": "docs/2026-12-28.md"
+      },
+      {
+        "title": "D. Minn. — December 23 habeas order, ECF 9",
+        "url": "https://law.justia.com/cases/federal/district-courts/minnesota/mndce/0:2026cv05298/238140/9/"
+      },
+      {
+        "title": "Star Tribune — December 26 reported release",
+        "url": "https://www.startribune.com/immigrant-thought-to-have-tuberculosis-is-to-be-released-from-appleton/601954706"
+      },
+      {
+        "title": "Washington Post — December 27 recruitment oversight (HN)",
+        "url": "https://www.washingtonpost.com/immigration/2026/12/27/rushed-into-job-some-ice-recruits-made-unlawful-arrests-used-deadly-force/"
+      },
+      {
+        "title": "Guardian — December 26 detention mortality (HN)",
+        "url": "https://www.theguardian.com/us-news/2026/dec/26/ice-custody-three-people-die-four-days"
+      },
+      {
+        "title": "WOLA — December 26 border update (HN)",
+        "url": "https://www.wola.org/2026/12/u-s-mexico-border-update-border-barrier-construction-closures-of-tijuana-migrant-shelters-migrants-stranded-in-mexico/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "clock": "08:00 EST / 14:00 CET",
     "title": "A locator order is not proof of restored access",
