@@ -1,5 +1,38 @@
 [
   {
+    "date": "2026-12-29",
+    "clock": "08:00 EST / 14:00 CET",
+    "title": "A waiver is not proof of authorized access",
+    "summary": "Tohono O’odham interim appellate relief and official waiver; Massachusetts immigration adjudication reporting; Brigid Gaza mortality reporting. Compliance, pending filings and cue alignment unverified.",
+    "srt": "editions/2026-12-29.srt",
+    "sources": [
+      {
+        "title": "Dated source reader and timing limitations",
+        "url": "docs/2026-12-29.md"
+      },
+      {
+        "title": "D.C. Circuit — December 26 administrative injunction (HN)",
+        "url": "https://storage.courtlistener.com/recap/gov.uscourts.cadc.43527/gov.uscourts.cadc.43527.01208921530.0.pdf"
+      },
+      {
+        "title": "Reuters — December 28 border wall reporting (HN)",
+        "url": "https://www.reuters.com/legal/government/us-court-temporarily-blocks-border-wall-opposed-by-native-americans-2026-12-28/"
+      },
+      {
+        "title": "Federal Register — December 23 waiver, 91 FR 85412–13",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-23/html/2026-26175.htm"
+      },
+      {
+        "title": "Boston Globe — December 28 immigration adjudication",
+        "url": "https://www.bostonglobe.com/2026/12/28/metro/immigration-court-record-deportation-orders/"
+      },
+      {
+        "title": "AP via Winnipeg Free Press — December 28 Gaza mortality reporting (HN)",
+        "url": "https://www.winnipegfreepress.com/arts-and-life/life/faith/2026/12/28/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-gazas-health-ministry-says"
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "clock": "08:00 EST / 14:00 CET",
     "title": "Release and medical access are separate outcomes",
