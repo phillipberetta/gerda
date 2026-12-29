@@ -593,5 +593,64 @@
     ],
     "status": "AP reporting via syndication; attributed ministry cumulative figures",
     "note": "Published Dec. 28; ministry reports a new cumulative mortality threshold, including deaths since the October 2025 ceasefire. Israel says continuing operations target militants and respond to ceasefire violations. The ministry's aggregate does not distinguish civilians from combatants; individual circumstances and attribution not independently audited. A ceasefire commitment is distinct from its observed performance and civilian protection. Checked Dec. 28; direct AP retrieval failed, syndication verified."
+  },
+  {
+    "title": "HUD v. National Alliance to End Homelessness — Supreme Court stay application",
+    "url": "https://www.supremecourt.gov/search.aspx?filename=/docket/docketfiles/html/public/26a921.html",
+    "date": "2026-12-28",
+    "tags": [
+      "records",
+      "Brigid"
+    ],
+    "status": "primary docket; pending emergency application",
+    "note": "Filed Dec. 28, No. 26A921; response due Jan. 4, 2027 at 2 p.m. EST. HUD seeks interim relief from the Nov. 20 grant-criteria order and asserts discretion over funding priorities; challengers prevailed below on statutory authority and adequacy of explanation. HUD bears the stay burden. Operative award notices, renewal records and disbursements are needed to establish lawful funding and continuity of housing services. No Supreme Court stay, actual awards or beneficiary outcomes verified. Checked Dec. 29 via the Court's search-rendered docket; direct docket URL failed.",
+    "reader": "https://www.scotusblog.com/2026/12/trump-administration-asks-supreme-court-to-intervene-in-homelessness-funding-dispute/"
+  },
+  {
+    "title": "Sukmanowski v. Barbosa da Cunha — Supreme Court argument scheduled",
+    "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-104.html",
+    "date": "2026-12-28",
+    "tags": [
+      "records",
+      "Brigid"
+    ],
+    "status": "primary docket; merits argument scheduled",
+    "note": "Dec. 28 docket entry sets argument for Feb. 22, 2027; respondent brief due Jan. 13. Dispute concerns statutory detention authority and availability of bond hearings for people who entered without inspection. Government seeks mandatory detention interpretation; respondent contests it. Scheduling neither decides the statutory question nor establishes entitlement to release in every individual case. Checked Dec. 29.",
+    "reader": "https://www.lawcommentary.com/articles/supreme-court-ice-immigration-detention-bond-hearings"
+  },
+  {
+    "title": "Haiti: UN releases $7.5 million for people fleeing and remaining in Carrefour and host communities in southern Haiti",
+    "url": "https://reliefweb.int/report/haiti/haiti-un-releases-75-million-people-fleeing-and-remaining-carrefour-and-host-communities-southern-haiti",
+    "date": "2026-12-28",
+    "tags": [
+      "records",
+      "Brigid"
+    ],
+    "status": "OCHA funding announcement via ReliefWeb; delivery pending verification",
+    "note": "Published Dec. 28; follows Dec. 23 emergency appeal. Humanitarian Fund reports $7.5 million allocated, prioritizing Haitian responders and assistance to displaced and remaining households and host communities. Allocation is not proof of disbursement, service delivery or restored medical access; implementing partners' delivery records are needed. Checked Dec. 29.",
+    "reader": "https://efe.com/mundo/2026-12-29/onu-destina-fondos-ayuda-haiti-violencia-comuna-carrefour/"
+  },
+  {
+    "title": "MSF suspends activities in two South Sudan clinics following armed robberies",
+    "url": "https://www.msf.org/msf-suspends-activities-two-south-sudan-clinics-following-armed-robberies",
+    "date": "2026-12-29",
+    "tags": [
+      "records",
+      "Brigid"
+    ],
+    "status": "first-party medical NGO operational statement; independently reported",
+    "note": "Published Dec. 29; reports suspension since Dec. 18 for at least six weeks following Nov. 28 and Dec. 18 incidents. MSF reports relocated staff are safe, but the affected communities lose access to its essential medical services. Resumption depends on credible sustained security guarantees. Alternative care and eventual restoration not independently verified. Checked Dec. 29.",
+    "reader": "https://www.reuters.com/business/healthcare-pharmaceuticals/msf-temporarily-closes-clinics-south-sudan-after-armed-attacks-2026-12-29/"
+  },
+  {
+    "title": "WFP Sudan Country Brief — December 2026",
+    "url": "https://reliefweb.int/report/sudan/wfp-sudan-country-brief-december-2026",
+    "date": "2026-12-29",
+    "tags": [
+      "records",
+      "Brigid"
+    ],
+    "status": "WFP operational report via ReliefWeb; attributed delivery counts",
+    "note": "Published Dec. 29, reporting November operations. WFP reports reaching 2.5 million people, down from 3.4 million in October, citing funding and operational constraints; school feeding and food deliveries also continued. Reported reach does not establish adequate rations, lasting nutrition outcomes or population-wide coverage. Checked Dec. 29."
   }
 ]
