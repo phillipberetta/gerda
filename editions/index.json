@@ -1,5 +1,38 @@
 [
   {
+    "date": "2026-12-30",
+    "clock": "08:00 EST / 14:00 CET",
+    "title": "Waiver and affirmative authority are distinct",
+    "summary": "New Tohono O’odham reply cites Biden v. Nebraska; Supreme Court detention argument scheduled; Brigid clinic suspensions. Disposition, compliance and cue alignment unverified.",
+    "srt": "editions/2026-12-30.srt",
+    "sources": [
+      {
+        "title": "Dated source reader and timing limitations",
+        "url": "docs/2026-12-30.md"
+      },
+      {
+        "title": "Tohono O’odham Nation — December 29 reply, Doc. 2210615",
+        "url": "https://ktar.com/wp-content/uploads/2026/12/APPELLANTS-REPLY-IN-SUPPORT-OF-RENEWED.pdf"
+      },
+      {
+        "title": "Capitol Media Services — December 29 reporting on federal opposition",
+        "url": "https://tucson.com/news/local/border/article_ec612bcf-8308-4223-a89f-30cd2bc45adc.html"
+      },
+      {
+        "title": "Supreme Court — No. 26-104, December 28 argument setting (HN)",
+        "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-104.html"
+      },
+      {
+        "title": "MSF — December 29 South Sudan clinic suspension (HN)",
+        "url": "https://www.msf.org/msf-suspends-activities-two-south-sudan-clinics-following-armed-robberies"
+      },
+      {
+        "title": "Scripps News — December 29 administration departures",
+        "url": "https://www.scrippsnews.com/politics/the-president/more-than-a-dozen-senior-officials-left-the-trump-administration-this-year-heres-who-left-and-why"
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "clock": "08:00 EST / 14:00 CET",
     "title": "A waiver is not proof of authorized access",
