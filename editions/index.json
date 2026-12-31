@@ -1,5 +1,46 @@
 [
   {
+    "date": "2026-12-31",
+    "clock": "08:00 EST / 14:00 CET",
+    "title": "Funding is not delivery; a directive is not compliance",
+    "summary": "New York habeas legal-aid commitment; Colorado detention-site compliance hearing; Brigid canceled humanitarian flights and nutrition shortages. Funding delivery, judicial compliance findings and cue alignment unverified.",
+    "srt": "editions/2026-12-31.srt",
+    "sources": [
+      {
+        "title": "Dated source reader and timing limitations",
+        "url": "docs/2026-12-31.md"
+      },
+      {
+        "title": "New York City — December 30 habeas project funding announcement",
+        "url": "https://www.nyc.gov/mayors-office/news/2026/12/mayor-mamdani-and-governor-hochul-announce--1-9-million-pro-bono"
+      },
+      {
+        "title": "Gothamist — December 30 independent reporting, updated",
+        "url": "https://gothamist.com/news/hochul-mamdani-fund-legal-aid-for-new-yorkers-detained-by-ice"
+      },
+      {
+        "title": "Colorado Public Radio — December 29 hearing (HN)",
+        "url": "https://www.cpr.org/2026/12/29/hudson-ice-detention-center-work-continued-federal-court-testimony/"
+      },
+      {
+        "title": "Colorado Politics — December 30 reporting on compliance hearing",
+        "url": "https://www.coloradopolitics.com/2026/12/30/work-continued-at-hudson-facility-after-injunction-ice-tells-court/"
+      },
+      {
+        "title": "OCHA — December 29 baseline (HN)",
+        "url": "https://www.unocha.org/news/todays-top-news-sudan-ethiopia-occupied-palestinian-territory-yemen"
+      },
+      {
+        "title": "OCHA — December 30 operational update",
+        "url": "https://www.unocha.org/news/todays-top-news-sudan-ukraine-occupied-palestinian-territory-yemen"
+      },
+      {
+        "title": "Scripps — December 29 departures retrospective",
+        "url": "https://www.scrippsnews.com/politics/the-president/more-than-a-dozen-senior-officials-left-the-trump-administration-this-year-heres-who-left-and-why"
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "clock": "08:00 EST / 14:00 CET",
     "title": "Waiver and affirmative authority are distinct",
