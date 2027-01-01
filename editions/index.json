@@ -1,5 +1,42 @@
 [
   {
+    "date": "2027-01-01",
+    "clock": "08:00 EST / 14:00 CET",
+    "title": "Mootness does not establish lawful custody",
+    "summary": "Tenth Circuit dismisses bond appeal on Article III grounds; Somalia transfer restrictions and limited licensing; Brigid risks to household support. Indiana medical-care dispute retained as baseline. Actual transfers, further custody outcomes and cue alignment unverified.",
+    "srt": "editions/2027-01-01.srt",
+    "sources": [
+      {
+        "title": "Dated source reader and timing limitations",
+        "url": "docs/2027-01-01.md"
+      },
+      {
+        "title": "White House — December 30 Somalia executive order",
+        "url": "https://www.whitehouse.gov/presidential-actions/2026/12/addressing-threats-to-the-united-states-posed-by-the-situation-in-somalia/"
+      },
+      {
+        "title": "OFAC — December 30 General License 1",
+        "url": "https://ofac.treasury.gov/system/files/100/somalia_gl1.pdf"
+      },
+      {
+        "title": "Reuters — December 31 humanitarian implications",
+        "url": "https://www.reuters.com/world/us/trump-signs-order-end-money-transfers-somalia-us-white-house-says-2026-12-31/"
+      },
+      {
+        "title": "Tenth Circuit — December 31 order, No. 25-1263",
+        "url": "https://www.ca10.uscourts.gov/sites/ca10/files/opinions/010111573009.pdf"
+      },
+      {
+        "title": "Guardian — December 30 Indiana detention medical-care reporting (HN)",
+        "url": "https://www.theguardian.com/us-news/2026/dec/30/speedway-slammer-ice-detainees"
+      },
+      {
+        "title": "White House — November 6 appointment (continuity baseline)",
+        "url": "https://www.whitehouse.gov/releases/2026/11/president-trump-names-stephen-miller-as-33rd-white-house-chief-of-staff/"
+      }
+    ]
+  },
+  {
     "date": "2026-12-31",
     "clock": "08:00 EST / 14:00 CET",
     "title": "Funding is not delivery; a directive is not compliance",
