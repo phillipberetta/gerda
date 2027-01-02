@@ -762,5 +762,41 @@
     ],
     "status": "UN operational report; attributed WHO estimates",
     "note": "Published Dec. 31. WHO estimates permanent prostheses have reached 21% of over 2,700 amputees remaining in Gaza since October 2023, based on ministry data. OCHA reports hospital generator failures and winter shelter delivery covering 14% of estimated requirements. Distinguish completed treatment, supplies awaiting entry, unmet need and the 2027 funding appeal. Sustained medical access and adequacy remain unverified. Checked Jan. 1, 2027."
+  },
+  {
+    "title": "California AB 1806 shooting probe law takes effect outside DOJ suit",
+    "url": "https://immigration-analytics.com/2027/01/01/california-ab-1806-detention-laws-take-effect/",
+    "date": "2027-01-01",
+    "tags": [
+      "records",
+      "immigration",
+      "administrative-law"
+    ],
+    "status": "legal reporting; AB 1806 chaptered text and federal complaint announcement checked",
+    "note": "Published Jan. 1; AB 1806 takes effect that day. Government Code §12525.4 assigns the state prosecutor fact gathering and public reporting for fatal immigration-officer shootings of unarmed civilians, subject to constitutional limits; prosecution requires warranted charges, with ordinary criminal burdens unchanged. DOJ's Dec. 30 Supremacy Clause challenge lists six other statutes, not AB 1806. No finding of constitutionality, completed investigation or remedy follows. Checked Jan. 2.",
+    "reader": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1806"
+  },
+  {
+    "title": "FAO–UNOSAT — Gaza farmers begin restoring damaged farmland",
+    "url": "https://www.fao.org/newsroom/detail/gaza-strip--farmers-begin-restoring-damaged-farmland-amid-widespread-agricultural-destruction--fao-unosat-assessment-finds/en",
+    "date": "2026-12-31",
+    "tags": [
+      "records",
+      "research",
+      "Brigid"
+    ],
+    "status": "UN technical assessment; attributed satellite-derived estimates",
+    "note": "Published Dec. 31; newly identified Jan. 2 after Jan. 1 coverage. October 2026 assessment identifies 221 hectares of newly cultivated land, including 158 hectares apparently rehabilitated, against 485 hectares available for cultivation (3.2% of total cropland). FAO reports equipment rental and rehabilitation assistance; damage and access restrictions persist. Cultivation is not proof of harvest, nutritional adequacy or sustained access."
+  },
+  {
+    "title": "OCHA Financial Tracking Service — 2026 coordinated plans, year-end funding snapshot",
+    "url": "https://fts.unocha.org/plans/overview/2026",
+    "date": "2027-01-02",
+    "tags": [
+      "records",
+      "Brigid"
+    ],
+    "status": "UN financial tracking data; live and revisable",
+    "note": "Observation date Jan. 2, 2027, covering 2026 appeals. FTS displays $17.38bn tracked against $35.09bn requirements (49.5%). Funding figures can be revised as reports arrive; this is not a final audited total. Appeal coverage measures financing, not disbursement to beneficiaries, delivered services or adequate protection; operational records are needed to establish those outcomes."
   }
 ]
